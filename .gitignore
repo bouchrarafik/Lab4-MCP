@@ -1,0 +1,31 @@
+# Environment
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+.env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Jupyter (si utilisé)
+.ipynb_checkpoints/
+
+# Models / large files (optionnel)
+*.bin
+*.gguf
